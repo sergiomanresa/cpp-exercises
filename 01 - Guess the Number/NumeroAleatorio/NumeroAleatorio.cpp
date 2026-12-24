@@ -10,10 +10,13 @@ int main()
 	int secretNumber = GetRandomNumber(1, 100);
 	int playerNumber = 0;
 	bool isCorrect = false;
+	int attempts = 0;
 
 	do
 	{
 		std::cout << "What is the secret number?\n";
+
+		attempts++;
 
 		if (std::cin >> playerNumber)
 		{
@@ -27,6 +30,8 @@ int main()
 			std::cout << "This is not a number\n";
 		}
 	} while (!isCorrect);
+
+	std::cout << "You needed " << attempts << " attempts" "\n";
 }
 
 int GetRandomNumber(int min, int max)
@@ -46,6 +51,7 @@ bool ShowHint(int playerNumber, int secretNumber)
 	if (playerNumber == secretNumber)
 	{
 		std::cout << "Congratulations, you guessed it. The number was " << secretNumber << "\n";
+
 		return true;
 	}
 
