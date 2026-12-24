@@ -31,7 +31,7 @@ int main()
 		}
 	} while (!isCorrect);
 
-	std::cout << "You needed " << attempts << " attempts" "\n";
+	std::cout << "You needed " << attempts << " attempts" <<"\n";
 }
 
 int GetRandomNumber(int min, int max)
